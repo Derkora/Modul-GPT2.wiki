@@ -72,4 +72,6 @@ Sedangkan sistem yang menjadi semakin cerdas dari waktu ke waktu tanpa intervens
 ## Referensi
 * https://aws.amazon.com/id/what-is/artificial-intelligence/
 * https://www.trivusi.web.id/2022/03/perbedaan-ai-ml-dl.html?m=1
+* https://www.trivusi.web.id/2023/03/algoritma-machine-learning.html?m=1
+
 
