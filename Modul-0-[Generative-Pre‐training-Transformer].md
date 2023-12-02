@@ -1,1 +1,5 @@
-## Pengenalan Artificial Intelligence (AI)
+# Pengenalan Artificial Intelligence (AI)
+
+## Pengertian
+
+
