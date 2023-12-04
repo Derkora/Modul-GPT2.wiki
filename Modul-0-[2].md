@@ -27,3 +27,15 @@ Decoder menggunakan representasi vektor untuk memprediksi output yang diminta. D
 GPT dilatih oleh para peneliti dan pengembangnya dengan pelatihan generatif sebagai kemampuan untuk melatih model bahasa dengan data yang tidak berlabel dan mencapai prediksi yang akurat. Misal kita ambil contoh GPT-3, GPT-3 dilatih dengan lebih dari 175 miliar parameter atau bobot. Rekayasawan melatihnya di lebih dari 45 terabita data dari berbagai sumber, seperti teks web, Common Crawl, buku, dan Wikipedia. Sebelum pelatihan, kualitas rata-rata set data ditingkatkan seiring perkembangan model dari versi 1 ke versi 3. 
 
 GPT-3 dilatih dalam mode semidiawasi. Pertama, rekayasawan machine learning memberi model deep learning data pelatihan yang tidak berlabel. GPT-3 akan memahami kalimat, memecahnya, dan merekonstruksinya menjadi kalimat baru. Dalam pelatihan tanpa pengawasan, GPT-3 berusaha untuk memberikan hasil yang akurat dan realistis dengan sendirinya. Kemudian, para rekayasawan machine learning akan menyempurnakan hasilnya dalam pelatihan yang diawasi, sebuah proses yang dikenal sebagai pembelajaran penguatan dengan umpan balik manusia (RLHF). 
+
+## Referensi
+* Dokumen Asli Jurnal : https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf
+* Medium : 
+  * https://medium.com/gamebrainz/a-comprehensive-overview-of-attention-is-all-you-need-21fb9dbf7124
+  * https://medium.com/@sh-tsang/review-attention-is-all-you-need-transformer-96c787ecdec1
+  * https://medium.com/data-science-in-your-pocket/attention-is-all-you-need-understanding-with-example-c8d074c37767
+  * Dan lain-lain
+* Video : 
+  * https://youtu.be/TQQlZhbC5ps?si=l4O_WXtRIQ3zh69L
+  * https://youtu.be/-4Oso9-9KTQ?si=7MEed4HCilHCvL4i
+  * Dan lain-lain
